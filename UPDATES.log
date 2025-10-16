@@ -1,0 +1,12 @@
+# UPDATES.log
+
+## 2025-10-16 — v1.1.0
+- Refactored client loop to **only run when enabled**; reduced per‑frame work.
+- Added `/fp [on|off|toggle]` with usage help; preserved toggle behavior.
+- Implemented light‑touch **EnforceFirstPerson** (500ms cadence) to avoid camera spam.
+- Centralized safe **ESX** detection; fallbacks when ESX is absent.
+- Added **AutoUnlockOnDeathOrCutscene** to prevent stuck states.
+- Hardened server logging with identifier resolution and nil checks.
+- Expanded and documented **DisabledControls**; kept look axes free.
+- Export now defined inline and returns boolean reliably.
+- Added README.md with install, SQL, config, commands, and notes.
